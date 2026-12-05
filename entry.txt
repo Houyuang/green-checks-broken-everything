@@ -1,0 +1,1 @@
+The checks are green because I made the tests check the tests — the app itself has never actually been run.
